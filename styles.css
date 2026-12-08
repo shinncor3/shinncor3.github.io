@@ -66,6 +66,20 @@ h1, h2, h3, p { margin-top: 0; }
 h2 { margin-bottom: 0; font-size: clamp(2.6rem, 5vw, 4.6rem); font-weight: 620; letter-spacing: -.065em; line-height: .98; }
 .section-intro { max-width: 380px; margin: 0 0 5px; color: var(--muted); font-size: .97rem; line-height: 1.8; }
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.visual-typeflow { background: #271d35; color: #f7f0fc; }
+.typeflow-preview { width: 76%; padding: 28px; border: 1px solid #786488; background: #181123; }
+.typeflow-preview span, .typeflow-preview small { display: block; color: #c5b7d1; font-size: .7rem; }
+.typeflow-preview strong { display: block; margin: 22px 0; font-size: 2rem; line-height: 1.1; }
+.typeflow-preview i { color: #d7bcff; font-family: Georgia, serif; font-weight: 400; }
+.more-projects { margin-top: 60px; }
+.more-projects h3 { margin: 0; font-size: 1.6rem; }
+.more-projects > p { margin: 8px 0 24px; color: var(--muted); }
+.project-list { padding: 0; margin: 0; list-style: none; border-top: 1px solid var(--line); }
+.project-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; padding: 17px 0; border-bottom: 1px solid var(--line); }
+.project-list li > span { display: flex; align-items: baseline; flex-wrap: wrap; gap: 12px 20px; }
+.project-list small { color: var(--muted); }
+.project-list a { color: var(--lime); font-size: .85rem; text-decoration: none; }
+.project-list a:hover { text-decoration: underline; }
 .project-card { overflow: hidden; border: 1px solid var(--line); background: var(--surface); transition: border-color .2s ease, transform .2s ease; }
 .project-card:hover { transform: translateY(-3px); border-color: rgba(215, 245, 108, .45); }
 .project-featured { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; }
