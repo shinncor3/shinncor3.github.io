@@ -132,6 +132,7 @@ h2 { margin-bottom: 0; font-size: clamp(2.6rem, 5vw, 4.6rem); font-weight: 620; 
 .focus-grid small { color: var(--soft); font-size: .68rem; line-height: 1.5; }
 
 .skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-block: 1px solid var(--line); }
+#skills .skills-grid { grid-template-columns: repeat(5, 1fr); }
 .skill-card { min-height: 200px; padding: 23px 20px; border-right: 1px solid var(--line); }
 .skill-card:first-child { border-left: 1px solid var(--line); }
 .skill-number { color: var(--lime); font-size: .66rem; }
@@ -186,7 +187,7 @@ h2 { margin-bottom: 0; font-size: clamp(2.6rem, 5vw, 4.6rem); font-weight: 620; 
   .section-heading { align-items: start; flex-direction: column; gap: 20px; }
   .section-intro { max-width: 550px; }
   .about-grid { gap: 45px; }
-  .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  .skills-grid, #skills .skills-grid { grid-template-columns: repeat(2, 1fr); }
   .skill-card:nth-child(3) { border-left: 1px solid var(--line); }
   .skill-card:nth-child(n+3) { border-top: 1px solid var(--line); }
   .outside-section { grid-template-columns: 1fr; gap: 35px; }
