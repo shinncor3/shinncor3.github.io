@@ -153,5 +153,10 @@
 <p class="foot-links"><a href="https://github.com/shinncor3">GitHub</a> <a href="https://x.com/shinncore">X, @shinncore</a> <a href="https://shinnsmp.netlify.app/">Shinn SMP</a> <a href="#top">Back to top</a></p>
 <p class="small">Designed and built by Faith Kola-Olusa, with Claude and Copilot and reviewed by her. © <span id="year">2026</span></p>
 </footer>
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+var links=[].slice.call(document.querySelectorAll('nav a[href^="#"]:not(.button)'));
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");if(a.getAttribute("href")==="#"+e.target.id)a.setAttribute("aria-current","true")})}})},{rootMargin:"-40% 0px -55% 0px"});links.forEach(function(a){var t=document.querySelector(a.getAttribute("href"));if(t)io.observe(t)})}
+</script>
 </body>
 </html>

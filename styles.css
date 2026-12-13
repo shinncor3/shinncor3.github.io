@@ -16,7 +16,7 @@
   --gutter:clamp(1rem,5vw,4rem);
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:5rem;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:6rem;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--text);font:400 1.125rem/1.5 var(--serif);text-wrap:pretty}
 ::selection{background:var(--btn);color:var(--on-accent)}
 img,svg{max-width:100%;height:auto}
@@ -36,6 +36,8 @@ a:hover{color:var(--accent)}
 .skip:focus{top:var(--s4)}
 
 .site-header,main>section,.contact{padding-inline:var(--gutter);max-width:1440px;margin-inline:auto}
+.site-header{position:sticky;top:0;z-index:5;max-width:none;padding-inline:max(var(--gutter),calc((100vw - 1440px)/2 + var(--gutter)));background:var(--bg)}
+.site-header nav a[aria-current=true]:not(.button){text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}
 .site-header{display:flex;flex-wrap:wrap;gap:var(--s3) var(--s6);align-items:center;justify-content:space-between;padding-block:var(--s5)}
 .wordmark{font-size:1.5rem;font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
 .site-header nav{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);align-items:center}
@@ -135,3 +137,20 @@ h3 .circled::after,dt .circled::after{border-width:2px}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+.ledger tbody tr{transition:background-color .2s var(--ease)}
+.ledger tbody tr:hover{background:var(--surface)}
+.ledger tbody th,.ledger td:first-of-type{padding-left:var(--s3)}
+.ledger thead th:first-child{padding-left:var(--s3)}
+.feature-art{transition:transform .25s var(--ease)}
+.feature:hover .feature-art{transform:translateY(-6px)}
+.steps dt{color:var(--text)}
+.steps>div{background:var(--bg);border-radius:var(--r2);padding:var(--s5)}
+.process .steps{padding-inline:var(--gutter)}
+.links a,.textlink{text-decoration-color:transparent;transition:color .2s var(--ease),text-decoration-color .2s var(--ease)}
+.links a:hover,.textlink:hover{text-decoration-color:currentColor}
+.button:hover{transform:translateY(-1px)}
+.hero h1{max-width:12ch}
+.hero-body .lede{margin-bottom:var(--s3)}
+@media (max-width:860px){.site-header{position:static}}
+@media (prefers-reduced-motion:reduce){.feature:hover .feature-art,.button:hover{transform:none}}
