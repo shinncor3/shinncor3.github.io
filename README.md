@@ -9,7 +9,7 @@ Built with Claude and GitHub Copilot, and reviewed by Faith.
 Concept: the site reads like a reviewed manuscript. A hand-drawn circle marks the words that matter, the same way a reviewer marks code before it ships.
 
 - Fonts (self-hosted in `fonts/`): Newsreader for text, a serif with an editorial voice, and IBM Plex Mono for links and tool names.
-- Colour tokens and contrast: text `#0F1A24` on `#F4F7F9` is 16.35:1, muted text `#46535F` is 7.33:1, accent `#0A5C73` is 6.99:1.
+- Colour tokens and contrast: dark grey `#1A1B1F` ground with purple accents. Text `#ECECF1` is 14.61:1, muted text `#A9AAB5` is 7.46:1, accent `#B79CFF` is 7.55:1, white on the button purple `#6D3FE0` is 6.11:1.
 - Follows the Unvibe rules: no gradients, eyebrows, middot chips, decorative numbering or side borders.
 
 ## Run locally
